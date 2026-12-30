@@ -1,0 +1,7 @@
+Flights = SUM(Routes[Departures])
+
+Passengers = SUM(Routes[Travellers])
+
+Seat load = DIVIDE([Passengers], SUM(Routes[Capacity]))
+
+On time = DIVIDE(SUM(Routes[Within15]), [Flights])
